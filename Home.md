@@ -258,14 +258,3 @@ Documentation is split into several categories:
   Explore and explain system concepts once they stabilize.
 
 Documentation is expected to grow alongside the system.
-
----
-
-## Scope Notes
-
-This document intentionally:
-- Does not describe cancellation/denial mechanics (tracked as TODOs)
-- Does not describe tests (not implemented yet)
-- Does not lock down final architecture
-
-Its purpose is orientation, not specification.
