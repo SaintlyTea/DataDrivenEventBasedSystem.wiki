@@ -1,5 +1,4 @@
 ## Overview
-- [[Home]]
 - [[Overview]]
 
 ## Architectural Decisions (ADRs)
