@@ -1,8 +1,7 @@
 # ADR-003: Handler Dispatch & Role Simplification
 **Date:** 2025-10-14  
 **Status:** Accepted  
-**Related:** [[ADR-000: Dynamic Abstract Events]], [[ADR-001: Evaluating Expressions]]
-
+**Related:** [[ADR‐000: Dynamic Abstract Events]], [[ADR‐001: Evaluating Expressions]]
 ---
 
 ## Context
