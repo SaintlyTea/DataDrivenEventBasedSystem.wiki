@@ -133,6 +133,41 @@ Define behavior when events trigger while the Applier is running.
 
 ---
 
+### Event Cancellation – Concept Definition
+
+**Goal:**  
+Define a clear and deterministic cancellation model for events and their dependants.
+
+**Concept Tasks:**
+- Create a **formal cancellation concept** describing:
+    - what it means for an event to be “cancelled”
+    - when cancellation is allowed
+    - how cancellation propagates
+- Define **event dependencies**:
+    - how an event declares that it depends on another event
+    - which event types are dependency-aware and which are not
+- Specify cancellation behavior:
+    - When an event is cancelled, all **dependent events** must:
+        - not be executed
+        - not be queued (to avoid wasted work)
+    - Cancellation only affects events that have **not yet executed**
+    - If an event has already executed in the chain, cancellation has **no effect**
+- Establish that **cancellation is always performed by another event**
+    - No implicit or system-level cancellation without an event cause
+- Decide where cancellation state is stored:
+    - EventContext
+    - EventOp
+    - separate cancellation registry
+- Document edge cases:
+    - composite / sequence events
+    - announcement-only triggers
+    - nested or chained event execution
+
+**Outcome:**  
+A well-defined cancellation model that is predictable, resource-efficient, and compatible with chained and composite events—without introducing retroactive state rewrites.
+
+---
+
 ## Deferred / Open Topics
 
 These are intentionally unresolved and tracked for future design work:
