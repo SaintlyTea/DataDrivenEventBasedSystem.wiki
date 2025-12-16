@@ -223,12 +223,12 @@ Firebolt is modeled as a **composite event** (a sequence):
 1. Player selects Firebolt and a target.
 2. An EventContext is created.
 3. A trigger such as `OnAbilityCastAnnounced` is emitted.
-4. All events that react to the announcement and meet their conditions are enqueued into the lifo.
-5. The Firebolt event itself is enqueued into the lifo.
+4. All events that react to the announcement and meet their conditions are enqueued into the fifo.
+5. The Firebolt event itself is enqueued into the fifo.
 6. The queue begins execution.
 7. When Firebolt executes:
    - It expands into its child events
-   - These child events are inserted into the fifo queue so they execute consecutively
+   - These child events are inserted into the lifo queue so they execute consecutively
 1. DealDamage executes.
 2. ApplyStatusEffect executes.
 3. Execution continues with the remaining queue.
