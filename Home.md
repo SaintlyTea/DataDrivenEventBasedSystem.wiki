@@ -99,7 +99,7 @@ A context carries the information an event runs with: what triggered it, the sha
 
 - Every queued event gets **its own context, of the type its class needs**, derived from the context that caused it ([ADR-005](https://github.com/SaintlyTea/DataDrivenEventBasedSystem/tree/feature/event-execution/docs/ADRs/ADR-005-context-construction-and-chain-derivation.md)).
 - `ContextBuilder` picks the context type from the event's class. Each context class copies only the fields it introduces, then delegates to its base.
-- Each payload type declares how it travels into derived contexts ([ADR-008]https://github.com/SaintlyTea/DataDrivenEventBasedSystem/tree/feature/event-execution/docs/ADRs/ADR-008-cancellation-and-propagating-payloads.md))
+- Each payload type declares how it travels into derived contexts ([ADR-008](https://github.com/SaintlyTea/DataDrivenEventBasedSystem/tree/feature/event-execution/docs/ADRs/ADR-008-cancellation-and-propagating-payloads.md))
   - **not at all**
   - **shared** (e.g. cancellations, so a cancel issued deep in a chain is seen everywhere)
   - **copied**
