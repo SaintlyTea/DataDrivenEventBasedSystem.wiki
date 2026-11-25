@@ -1,6 +1,5 @@
 ## Overview
-- [[Home]]
-**[Home](Home)**
+[Home](Home)
 
 **ADRs**
 - [000 · Rewrite in C++ with Godot as frontend](https://github.com/SaintlyTea/DataDrivenEventBasedSystem/tree/feature/event-execution/docs/ADRs/ADR-000-cpp-rewrite.md)
